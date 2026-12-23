@@ -9,3 +9,10 @@
 *.ico binary
 *.pdf binary
 *.zip binary
+
+# Documentation
+docs/** linguist-documentation=true
+*.html linguist-documentation=true
+
+# Generated files
+.archify/** linguist-generated=true
